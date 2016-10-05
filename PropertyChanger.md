@@ -1,1 +1,1 @@
-PropertyChanger hanges entities' properties by external name.
+PropertyChanger changes entity property by its external name.
