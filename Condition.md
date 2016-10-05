@@ -1,0 +1,1 @@
+Compares two entities' properties.
