@@ -1,6 +1,6 @@
 ### CEntity Setters
 ```
-SetEntityParent(EntityID, EntityID)
+void SetEntityParent(EntityID, EntityID)
 ```
 
 ### CLiveEntity Setters
