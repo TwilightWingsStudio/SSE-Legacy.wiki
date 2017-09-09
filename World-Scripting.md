@@ -21,9 +21,9 @@ void SetEntityPropByName(EntityID, CTString, <Type>)
 
 ```
 void SetEntityRotation(EntityID, FLOAT, FLOAT, FLOAT)
-void TeleportEntityToPosition()
-void TeleportEntityToPlacement()
-void TeleportEntityToEntity()
+void TeleportEntityToPosition(EntityID, X, Y, Z)
+void TeleportEntityToPlacement(EntityID, X, Y, Z, H, P, B)
+void TeleportEntityToEntity(EntityID, EntityID)
 ```
 
 ### Random Value Generators
@@ -34,5 +34,5 @@ FLOAT GenerateSyncSafeFloat()
 
 ### Events
 ```
-void SendEEventToEntity()
+void SendEEventToEntity(EntityID, INDEX, EntityID)
 ```
