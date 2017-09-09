@@ -1,1 +1,0 @@
-PropertyChanger changes entity property by its external name.
