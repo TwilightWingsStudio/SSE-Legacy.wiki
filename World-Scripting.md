@@ -1,3 +1,69 @@
+## Entities Library
+### Common Entity Checks
+```
+BOOL IsEntityValid(EntityID)
+BOOL IsLiveEntity(EntityID)
+BOOL IsRationalEntity(EntityID)
+BOOL IsMovableEntity(EntityID)
+BOOL IsPlayerEntity(EntityID)
+
+BOOL IsMarkerEntity(EntityID)
+BOOL IsInteractionProvider(EntityID)
+BOOL IsInteractionRelay(EntityID)
+
+BOOL IsEntityAlive(EntityID)
+BOOL IsEntityDead(EntityID)
+
+BOOL IsEntityActive(EntityID)
+```
+### CEnity Utilities
+```
+EntityID GetEntityParent(EntityID)
+INDEX GetEntityChildCount(EntityID)
+CTString GetEntityName(EntityID)
+CTString GetEntityClassName(EntityID)
+```
+### CLiveEntity Getters
+```
+FLOAT GetEntityArmor(EntityID)
+FLOAT GetEntityHealth(EntityID)
+FLOAT GetEntityShields(EntityID)
+INDEX GetEntityLevel(EntityID)
+INDEX GetEntityMoney(EntityID)
+INDEX GetEntitySupplies(EntityID)
+```
+
+### Properties Getter
+```
+<Type> GetEntityPropByName(EntityID, ULONG)
+```
+
+### Getters for Position and Orientation
+```
+FLOAT GetEntityPosX(EntityID)
+FLOAT GetEntityPosY(EntityID)
+FLOAT GetEntityPosZ(EntityID)
+
+FLOAT GetEntityRotH(EntityID)
+FLOAT GetEntityRotP(EntityID)
+FLOAT GetEntityRotB(EntityID)
+```
+
+### Distance Utils
+```
+FLOAT DistanceBetweenEntities(EntityID, EntityID)
+FLOAT DistanceBetweenPoints(FLOAT, FLOAT, FLOAT, FLOAT, FLOAT, FLOAT)
+```
+
+### Players Utils
+```
+EntityID GetPlayerEntityByPLID(INDEX)
+INDEX GetPlayerID(EntityID)
+INDEX GetPlayersCount()
+INDEX GetMaxPlayers()
+```
+
+## EntitiesEd Library
 ### CEntity Setters
 ```
 void SetEntityParent(EntityID, EntityID)
@@ -18,7 +84,6 @@ void SetEntityPropByName(EntityID, CTString, <Type>)
 ```
 
 ### Setters for Position and Orientation
-
 ```
 void SetEntityRotation(EntityID, FLOAT, FLOAT, FLOAT)
 void TeleportEntityToPosition(EntityID, X, Y, Z)
