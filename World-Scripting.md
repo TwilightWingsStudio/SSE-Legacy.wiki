@@ -98,6 +98,8 @@ void TeleportEntityToEntity(EntityID, EntityID)
 ```
 
 ### Random Value Generators
+Actually even random value generation will change world state (random seed for next value).
+It is the reason why these functions are in **EntitiesEd** library.
 ```
 INDEX GenerateSyncSafeInt()
 FLOAT GenerateSyncSafeFloat()
