@@ -1,3 +1,9 @@
+**World Scripting** - is one of key features. It gives you way to write some hard logic into one file and use it instead placing and setting up of thousands of triggers.
+
+Scripting API divided into two libraries:
+ - **Entities** - contains set of functions for getting data. Any of these functions can't affect data inside of entity.
+ - **EntitiesEd** - contains set of functions for editing data stored inside of entities. 
+
 ## Entities Library
 ### Common Entity Checks
 ```
