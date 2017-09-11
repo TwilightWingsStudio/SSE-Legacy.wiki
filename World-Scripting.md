@@ -103,7 +103,7 @@ INDEX GenerateSyncSafeInt()
 FLOAT GenerateSyncSafeFloat()
 ```
 
-### Events
+### Events Sending
 ```
 void SendEEventToEntity(EntityID, INDEX, EntityID)
 ```
