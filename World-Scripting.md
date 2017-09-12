@@ -22,7 +22,14 @@ BOOL IsEntityDead(EntityID)
 
 BOOL IsEntityActive(EntityID)
 ```
-### CEnity Utilities
+
+### Exact Class Checks
+```
+BOOL IsEntityOfClass(EntityID, CTString)
+BOOL IsEntityDerivedFromClass(EntityID, CTString)
+```
+
+### CEntity Utilities
 ```
 EntityID GetEntityParent(EntityID)
 INDEX GetEntityChildCount(EntityID)
