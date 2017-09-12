@@ -6,6 +6,7 @@ Scripting API divided into two libraries:
 
 ## Entities Library
 ### Common Entity Checks
+Designed for recognizion which type of entity do you operate with.
 ```
 BOOL IsEntityValid(EntityID)
 BOOL IsLiveEntity(EntityID)
