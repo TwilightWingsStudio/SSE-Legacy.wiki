@@ -1,5 +1,18 @@
 **World Scripting** - is one of key features. It gives you way to write some hard logic into one file and use it instead placing and setting up of thousands of triggers.
 
+Every script have 6 global variables i.e. 5 slots and _penCausedID
+
+Every slot contains ID of entity suitable to Slot N in the Script Holder entity.
+```
+_slot1
+_slot2
+_slot3
+_slot4
+_slot5
+```
+
+_penCausedID contains ID of trigger chain initiator. I.e. penCaused.
+
 Scripting API divided into two libraries:
  - **Entities** - contains set of functions for getting data. Any of these functions can't affect data inside of entity.
  - **EntitiesEd** - contains set of functions for editing data stored inside of entities. 
