@@ -11,7 +11,7 @@ _slot4
 _slot5
 ```
 
-_penCausedID contains ID of trigger chain initiator. I.e. penCaused.
+**_penCausedID** contains ID of trigger chain initiator - **penCaused**.
 
 Scripting API divided into two libraries:
  - **Entities** - contains set of functions for getting data. Any of these functions can't affect data inside of entity.
