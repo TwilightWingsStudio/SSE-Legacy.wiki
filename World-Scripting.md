@@ -2,7 +2,7 @@
 
 Every script have 6 global variables i.e. 5 slots and _penCausedID
 
-Every slot contains ID of entity suitable to Slot N in the Script Holder entity.
+Every slot contains ID of entity suitable to Slot N in the **Script Holder** entity.
 ```
 _slot1
 _slot2
