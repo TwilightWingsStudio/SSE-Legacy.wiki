@@ -127,6 +127,7 @@ FLOAT GenerateSyncSafeFloat()
 ```
 
 ### Events Sending
+First entity is a target. Second one is **penCaused** argument.
 ```
 void SendEEventToEntity(EntityID, INDEX, EntityID)
 ```
