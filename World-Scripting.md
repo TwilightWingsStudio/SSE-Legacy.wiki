@@ -1,5 +1,7 @@
 **World Scripting** - is one of key features. It gives you way to write some hard logic into one file and use it instead placing and setting up of thousands of triggers.
 
+Engine uses Lua scripting language.
+
 Every script have 6 global variables i.e. 5 slots and **_penCausedID**
 
 Every slot contains ID of entity suitable to **Slot N** in the **Script Holder** entity.
